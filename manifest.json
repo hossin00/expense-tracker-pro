@@ -1,0 +1,27 @@
+{
+  "name": "Expense Tracker Pro",
+  "short_name": "Expense",
+  "description": "Track expenses offline. Charts and CSV export.",
+  "start_url": "/expense-tracker-pro/",
+  "scope": "/expense-tracker-pro/",
+  "display": "standalone",
+  "background_color": "#0a0800",
+  "theme_color": "#f59e0b",
+  "categories": [
+    "productivity"
+  ],
+  "icons": [
+    {
+      "src": "/expense-tracker-pro/icons/icon-192x192.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any maskable"
+    },
+    {
+      "src": "/expense-tracker-pro/icons/icon-512x512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any maskable"
+    }
+  ]
+}
